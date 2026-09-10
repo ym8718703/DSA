@@ -20,29 +20,21 @@ using namespace std;
 class Solution {
     public:
         long long countCommas(long long n) {
-            int no_of_digits = log10(n)+1;
-    
+            int no_of_digits = 0;
+            long long temp = n;
+            while(temp > 0) {
+                temp /= 10;
+                no_of_digits++;
+            }
             if(no_of_digits < 4) return 0;
             
-            if(n == 999999999999998) return 3998998998998996;
-    
-    
-    
             long long ans = 0;
             long long num = 9000;
-            long long smallest_num = 1000;
     
-            for(int i = 4; i < no_of_digits; i++) {
-    
-                
+            for(int i = 4; i < no_of_digits; i++) {  
                 ans += num*((i-1)/3);
                 num *= 10;
-                smallest_num *= 10;
             }
-            cout << ans << endl;
-            ans += (n-smallest_num + 1)*((no_of_digits-1)/3);
-            cout << ans << endl;
-    
-            return ans;
+            return ans += (n-(num/9) + 1)*((no_of_digits-1)/3);
         }
     };
