@@ -5,7 +5,7 @@ using namespace std;
 
 /*
  * LC | 141 | Linked List Cycle
- * Difficulty: Medium 
+ * Difficulty: Easy 
  * Topic: Linked List
  * Date: Sep 9
  * Status: solved
