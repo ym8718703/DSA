@@ -6,13 +6,13 @@
 using namespace std;
 
 /*
- * LC | 1344 |  Angle Between Hands of a Clock
- * Topic: Array
- * Date: June 18
+ * LC | 1658 |  Minimum Operations to Reduce X to Zero
+ * Topic: array
+ * Date: Sep 23
  * Status: daily | struggling
  * 
  * 
- * Approach: Math
+ * Approach: Sliding Window
  * Time: O(1) | Space: O(1)
 */
 
